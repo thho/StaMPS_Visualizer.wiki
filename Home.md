@@ -1,6 +1,6 @@
 # StaMPS-Visualizer Wiki
 
-Description of all realized and planed features to be added.
+Description of all realized and planned features to be added.
 
 ## Road map
 
