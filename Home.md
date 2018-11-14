@@ -1,6 +1,6 @@
 # StaMPS-Visualizer Wiki
 
-Description of all realized and planned features to be added.
+Description of all realized and planned features.
 
 ## Road map
 
@@ -18,4 +18,3 @@ Description of all realized and planned features to be added.
 |import GPS reference data as .geojson, .kml or .csv|planned|| 
 |find nearest GPS reference point for each DInSAR measurement point|planned||
 |add GPS reference trend line to DInSAR measurement trend line| planned||
-|add DInSAR to be assumes stable reference point|planned||
